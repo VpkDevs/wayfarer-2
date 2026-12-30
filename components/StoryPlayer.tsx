@@ -4,7 +4,7 @@
 */
 
 import React, { useEffect, useRef, useState } from 'react';
-import { Play, Pause, Loader2, Volume2, ArrowDown, MapOff } from 'lucide-react';
+import { Play, Pause, Loader2, Volume2, ArrowDown, MapPinOff } from 'lucide-react';
 import { AudioStory, RouteDetails, StorySegment } from '../types';
 import InlineMap from './InlineMap';
 
@@ -162,7 +162,7 @@ const StoryPlayer: React.FC<Props> = ({ story, route, onSegmentChange, isBackgro
                />
            ) : (
                <div className="w-full h-full flex flex-col items-center justify-center text-wayfarer-300 bg-wayfarer-50">
-                   <MapOff size={48} className="mb-4 opacity-50"/>
+                   <MapPinOff size={48} className="mb-4 opacity-50"/>
                    <p className="font-serif text-xl opacity-50">Map Unavailable</p>
                    <p className="text-sm mt-2 max-w-xs text-center opacity-40">Audio playback continues normally.</p>
                </div>
